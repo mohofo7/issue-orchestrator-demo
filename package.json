@@ -1,0 +1,11 @@
+{
+  "name": "tinytext",
+  "version": "0.1.0",
+  "description": "Tiny text helpers. A demo repo for IssuePilot.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

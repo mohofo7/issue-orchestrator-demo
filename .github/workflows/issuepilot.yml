@@ -1,0 +1,29 @@
+name: IssuePilot
+on:
+  issues:
+    types: [labeled]
+  issue_comment:
+    types: [created]
+  pull_request_review_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+concurrency:
+  group: issuepilot-${{ github.event.issue.number || github.event.pull_request.number }}
+jobs:
+  issuepilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: mohofo7/issue-pilot@v0
+        with:
+          api-key: ${{ secrets.ANTHROPIC_API_KEY }}
+          tracer: langfuse
+          langfuse-public-key: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+          langfuse-secret-key: ${{ secrets.LANGFUSE_SECRET_KEY }}
+          langfuse-base-url: ${{ vars.LANGFUSE_BASE_URL }}
