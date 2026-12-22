@@ -1,5 +1,0 @@
-# IssuePilot settings for this repo. See https://github.com/mohofo7/issue-pilot#configuration
-allowedCommands:
-  - npm test
-maxIterations: 20
-maxCostUsd: 1

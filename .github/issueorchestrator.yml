@@ -1,0 +1,5 @@
+# IssueOrchestrator settings for this repo. See https://github.com/mohofo7/issue-orchestrator#configuration
+allowedCommands:
+  - npm test
+maxIterations: 20
+maxCostUsd: 1
