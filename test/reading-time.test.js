@@ -14,3 +14,8 @@ test("readingTime handles the 200 word boundary", () => {
   assert.equal(readingTime("word ".repeat(200)), 1);
   assert.equal(readingTime("word ".repeat(201)), 2);
 });
+
+test("readingTime accepts a custom words per minute", () => {
+  assert.equal(readingTime("word ".repeat(450), 100), 5);
+  assert.equal(readingTime("word ".repeat(450), 300), 2);
+});
