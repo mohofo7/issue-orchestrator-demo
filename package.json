@@ -1,7 +1,7 @@
 {
   "name": "tinytext",
   "version": "0.1.0",
-  "description": "Tiny text helpers. A demo repo for IssuePilot.",
+  "description": "Tiny text helpers. A demo repo for IssueOrchestrator.",
   "type": "module",
   "main": "src/index.js",
   "scripts": {

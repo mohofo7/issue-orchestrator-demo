@@ -1,4 +1,4 @@
-name: IssuePilot
+name: IssueOrchestrator
 on:
   issues:
     types: [labeled]
@@ -11,16 +11,16 @@ permissions:
   issues: write
   pull-requests: write
 concurrency:
-  group: issuepilot-${{ github.event.issue.number || github.event.pull_request.number }}
+  group: issueorchestrator-${{ github.event.issue.number || github.event.pull_request.number }}
 jobs:
-  issuepilot:
+  issueorchestrator:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - uses: mohofo7/issue-pilot@v0
+      - uses: mohofo7/issue-orchestrator@v0
         with:
           api-key: ${{ secrets.ANTHROPIC_API_KEY }}
           tracer: langfuse
