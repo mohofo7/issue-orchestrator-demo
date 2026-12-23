@@ -19,3 +19,14 @@ test("readingTime accepts a custom words per minute", () => {
   assert.equal(readingTime("word ".repeat(450), 100), 5);
   assert.equal(readingTime("word ".repeat(450), 300), 2);
 });
+
+test("readingTime rejects an invalid words per minute", () => {
+  for (const bad of [0, -100, NaN, Infinity, null, "200"]) {
+    assert.throws(() => readingTime("a b", bad), RangeError);
+  }
+  assert.throws(() => readingTime("", 0), RangeError);
+});
+
+test("readingTime uses the default when words per minute is undefined", () => {
+  assert.equal(readingTime("a b", undefined), 1);
+});

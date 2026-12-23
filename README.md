@@ -2,6 +2,8 @@
 
 Tiny text helpers: `slugify`, `truncate`, `wordCount` and `readingTime`.
 
+`readingTime(text, wordsPerMinute = 200)` returns the estimated minutes to read `text`, rounded up. `wordsPerMinute` is optional and must be a finite number greater than 0, otherwise a `RangeError` is thrown.
+
 This repo is a live demo of [IssueOrchestrator](https://github.com/mohofo7/issue-orchestrator), an AI coding teammate for GitHub. Browse the [issues](../../issues) and [pull requests](../../pulls) to see it work:
 
 1. A maintainer adds the `ai:spec` label to an issue, and IssueOrchestrator comments with a spec.
