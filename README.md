@@ -10,7 +10,7 @@ This repo is a live demo of [IssueOrchestrator](https://github.com/mohofo7/issue
 
 Every IssueOrchestrator comment links to a Langfuse trace of the run.
 
-IssueOrchestrator runs here as a GitHub Action: see [`.github/workflows/issueorchestrator.yml`](.github/workflows/issueorchestrator.yml) and [`.github/issueorchestrator.yml`](.github/issueorchestrator.yml).
+IssueOrchestrator runs here as a GitHub Action: see [`.github/workflows/issueorchestrator.yml`](.github/workflows/issueorchestrator.yml) and [`.orchestrator/config.yml`](.orchestrator/config.yml).
 
 ```bash
 npm test
